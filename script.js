@@ -37,11 +37,6 @@ const appConfigs = {
                 <li>Improved the developer onboarding guide with step-by-step setup for AWS Parameter Store and access tokens</li>
                 <li>Work in an Agile Scrum team with daily scrum, sprint planning and sprint demos</li>
             </ul>
-            <p><strong>Software Developer – AI Trainer (Remote)</strong> at DataAnnotation (Nov 2024 – Mar 2025)</p>
-            <ul>
-                <li>Reviewed AI-generated code responses to user prompts in Python, JavaScript, and other languages, judging correctness and logic</li>
-                <li>Provided corrected code or rubric-based written feedback on flawed outputs to refine the model's future behavior</li>
-            </ul>
 
             <h3>Technical Skills</h3>
             <p><strong>Languages:</strong> C#, Python, Java, JavaScript, TypeScript, C, C++, SQL, HTML, CSS</p>
@@ -460,7 +455,7 @@ const appConfigs = {
                                 Hi! I'm here to help you learn about Sidhant Kumar. I can answer questions about his:
                                 <ul>
                                     <li>📚 Education at Dalhousie University (4.13/4.3 CGPA)</li>
-                                    <li>💼 Software Development Internship at Quest Software & AI Trainer role at DataAnnotation</li>
+                                    <li>💼 Software Development Internship at Quest Software</li>
                                     <li>🚀 Projects like seaSEArch, PeerSync, VoiceToSQL, Groki, and more</li>
                                     <li>⚡ Technical skills in C#, Python, TypeScript, React, FastAPI, Kubernetes, and more</li>
                                     <li>🎯 Career goals and achievements</li>
@@ -1217,10 +1212,6 @@ EXPERIENCE:
    - Takes work items from Azure Boards through the full SDLC: code with GitHub Copilot, pull requests on GitHub, testing on his own stage environment, then deployment to a shared environment for QA review against acceptance criteria
    - Improved the developer onboarding guide
    - Works in an Agile Scrum team with daily scrum, sprint planning and sprint demos
-
-2. Software Developer – AI Trainer (Remote) at DataAnnotation (Nov 2024 – Mar 2025)
-   - Reviewed AI-generated code responses in Python, JavaScript, and other languages, judging correctness and logic
-   - Provided corrected code or rubric-based written feedback on flawed outputs to refine the model's future behavior
 
 EDUCATION:
 - Bachelor of Computer Science (Co-op) at Dalhousie University, Halifax, NS (Sept 2023 – expected August 2027)
