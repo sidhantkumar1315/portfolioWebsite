@@ -8,9 +8,10 @@ const appConfigs = {
             <div style="margin-top: 30px;">
                 <h3>Quick Overview:</h3>
                 <ul>
-                    <li><strong>Status:</strong> Open to new opportunities (Summer/Fall 2026)</li>
-                    <li><strong>Education:</strong> Computer Science at Dalhousie University</li>
-                    <li><strong>CGPA:</strong> 4.11/4.3</li>
+                    <li><strong>Now:</strong> Software Development Intern at Quest Software (Sep 2026 – Apr 2027)</li>
+                    <li><strong>Status:</strong> Open to new-grad software roles after graduating in August 2027</li>
+                    <li><strong>Education:</strong> Bachelor of Computer Science (Co-op) at Dalhousie University</li>
+                    <li><strong>CGPA:</strong> 4.13/4.3</li>
                     <li><strong>Location:</strong> Halifax, NS</li>
                 </ul>
             </div>
@@ -21,17 +22,20 @@ const appConfigs = {
         title: 'About - Sidhant Kumar',
         content: `
             <h2>About Me</h2>
-            <p>I'm a Computer Science student at Dalhousie University maintaining a 4.0+ GPA while building real software
-            on the side. Most recently I did an IT internship at Sewa International in New Delhi. When I'm not studying,
-            I'm shipping VS Code extensions, AI-powered web apps, and full-stack platforms. I believe in learning by doing
-            and turning ideas into working software. Open to new opportunities for Summer/Fall 2026.</p>
+            <p>I'm a Computer Science (Co-op) student at Dalhousie University with a 4.13/4.3 CGPA, graduating in August 2027.
+            Right now I'm a Software Development Intern at Quest Software, working on a production product that backs up and
+            restores Microsoft Entra ID. Outside work, I build AI-powered web apps, VS Code extensions, and full-stack platforms.
+            I'm most interested in backend development, AI, API integrations, and cloud, and I'm open to new-grad roles after I graduate.</p>
             
             <h3>Professional Experience</h3>
-            <p><strong>Information Technology Intern (Hybrid)</strong> at Sewa International — New Delhi, India (Jan 2026 – Apr 2026)</p>
+            <p><strong>Software Development Intern (Remote)</strong> at Quest Software — Identity Recovery for Microsoft Entra ID (Sep 2026 – Apr 2027)</p>
             <ul>
-                <li>Triaged and resolved internal IT tickets in Zoho Desk — hardware, software, networking, and account-access issues for staff across the organization</li>
-                <li>Authored runbooks and technical documentation that standardized the IT team's ticket-resolution and onboarding workflows</li>
-                <li>Contributed to IT and CS projects through data management, software operations, and system update rollouts working directly with the IT Manager</li>
+                <li>Closed about 40 work items and merged 30+ pull requests in C# and Python microservices on Kubernetes, including bug fixes, features and UI changes, for a production product that backs up and restores Microsoft Entra ID</li>
+                <li>Fixed restore bugs involving service principals, Conditional Access policies and Intune devices, finding root causes with Freelens, pytest, Microsoft Graph Explorer and GitHub Copilot</li>
+                <li>Building a feature that records the initiating user's email in the event log, so customers can trace who started each event</li>
+                <li>Take work items from Azure Boards through the full SDLC: code with GitHub Copilot, open pull requests on GitHub, test on my own stage environment, then deploy to the shared environment for QA review against acceptance criteria</li>
+                <li>Improved the developer onboarding guide with step-by-step setup for AWS Parameter Store and access tokens</li>
+                <li>Work in an Agile Scrum team with daily scrum, sprint planning and sprint demos</li>
             </ul>
             <p><strong>Software Developer – AI Trainer (Remote)</strong> at DataAnnotation (Nov 2024 – Mar 2025)</p>
             <ul>
@@ -40,10 +44,12 @@ const appConfigs = {
             </ul>
 
             <h3>Technical Skills</h3>
-            <p><strong>Languages:</strong> Python, Java, JavaScript, C, Node.js, HTML, CSS, SQL, PHP</p>
-            <p><strong>Frameworks & Libraries:</strong> React, Express.js, Flask, Tailwind CSS, Bootstrap, NumPy, Pandas, Plotly</p>
-            <p><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB, Oracle</p>
-            <p><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Cursor, IntelliJ, PyCharm, Android Studio, Jupyter, Postman, Vercel, Zoho Desk</p>
+            <p><strong>Languages:</strong> C#, Python, Java, JavaScript, TypeScript, C, C++, SQL, HTML, CSS</p>
+            <p><strong>Frameworks & Libraries:</strong> React, Node.js, Express, FastAPI, Flask, NumPy, pandas, pytest, Tailwind CSS, Vite</p>
+            <p><strong>Cloud & DevOps:</strong> Kubernetes, Docker, Azure DevOps (Boards, Pipelines), GitHub Actions, AWS (EC2, S3, Lambda, DynamoDB)</p>
+            <p><strong>Databases:</strong> Microsoft SQL Server, PostgreSQL, MySQL, MongoDB, SQLite, Oracle</p>
+            <p><strong>Tools & Platforms:</strong> Git, GitHub, GitHub Copilot, Visual Studio, VS Code, Postman, Linux, Microsoft Entra ID, Microsoft Graph API, Vercel, Render</p>
+            <p><strong>Practices:</strong> Agile, Scrum, CI/CD, REST APIs, Unit Testing, Object-Oriented Programming, Data Structures and Algorithms</p>
             <p><strong>Machine Learning:</strong> Linear Regression, Gradient Descent, Feature Engineering, Data Preprocessing, Model Evaluation</p>
             
             <h3>Certifications</h3>
@@ -53,6 +59,7 @@ const appConfigs = {
                         📄 View Certificate
                     </a>
                 </li>
+                <li>Programming Foundations: Secure Coding (LinkedIn Learning)</li>
             </ul>
             
             <h3>Awards</h3>
@@ -62,6 +69,20 @@ const appConfigs = {
             </ul>
             
             <h3>Extra Curricular</h3>
+            <div style="margin-top: 20px;">
+                <h4>RBC HubHacks 2026</h4>
+                <p><strong>Halifax, NS</strong> | Nov 2026</p>
+                <ul>
+                    <li>Built seaSEArch with a team of 5: an offline tool that helps Coastal Action, a Nova Scotia environmental non-profit, find, identify and count fish in underwater survey videos</li>
+                </ul>
+            </div>
+            <div style="margin-top: 20px;">
+                <h4>Dalhousie Programming Contest</h4>
+                <p><strong>Dalhousie University, Halifax, NS</strong> | Nov 2025</p>
+                <ul>
+                    <li>Competed in a 2-hour, 5-question algorithmic contest with no internet or AI tools</li>
+                </ul>
+            </div>
             <div style="margin-top: 20px;">
                 <h4>NASA Space Apps Challenge</h4>
                 <p><strong>Dalhousie University, Halifax, NS</strong> | Oct 2024</p>
@@ -99,6 +120,27 @@ const appConfigs = {
             <h2>Featured Projects</h2>
             <div class="projects-container">
                 <div class="project-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>seaSEArch — Offline Fish Survey Video Analysis (RBC HubHacks 2026)</h3>
+                            <div class="tech-badges">
+                                <span class="tech-badge python">Python</span>
+                                <span class="tech-badge streamlit">Streamlit</span>
+                                <span class="tech-badge opencv">OpenCV</span>
+                                <span class="tech-badge yolo">YOLO</span>
+                                <span class="tech-badge ai">BioCLIP 2</span>
+                                <span class="tech-badge sqlite">SQLite</span>
+                            </div>
+                        </div>
+                        <p>Co-built with a team of 5 at RBC HubHacks 2026: an offline tool that helps Coastal Action, a Nova Scotia environmental non-profit, find, identify and count fish in underwater survey videos on their own laptop, with no cloud AI.</p>
+                        <p>Cut a 36-minute 4K survey video to 27 moments (about 2.6 minutes) to review, skipping about 93% of the footage, using OpenCV motion detection.</p>
+                        <p>Added optional local AI suggestions (YOLO, BioCLIP 2) that a person confirms, backed by 86 automated tests.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/AbeedMulla/seaSEArch" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                        <p class="project-duration">Nov 2026</p>
+                    </div>
+
                     <div class="project-card" data-project="peersync">
                         <div class="project-header">
                             <h3>PeerSync — Real-Time Collaborative Coding VS Code Extension</h3>
@@ -111,7 +153,7 @@ const appConfigs = {
                                 <span class="tech-badge simplepeer">SimplePeer</span>
                             </div>
                         </div>
-                        <p>Built and shipped a full-stack VS Code extension to the Marketplace with real-time collaborative coding, live cursors, text chat, and P2P audio/video calling.</p>
+                        <p>Built and shipped a full-stack VS Code extension to the Marketplace (70+ installs) with real-time collaborative coding, live cursors, text chat, and P2P audio/video calling.</p>
                         <p>Implemented conflict-free multi-user editing via Yjs CRDT broadcasting delta updates over Socket.io, plus WebRTC P2P audio/video with canvas-based Picture-in-Picture compositing.</p>
                         <p>Designed a Node.js signaling server on Render handling room management, SDP/ICE relay, workspace snapshot sync, and multi-language code execution with live output streaming.</p>
                         <div class="project-links">
@@ -129,11 +171,11 @@ const appConfigs = {
                                 <span class="tech-badge vite">Vite</span>
                                 <span class="tech-badge fastapi">FastAPI</span>
                                 <span class="tech-badge python">Python</span>
-                                <span class="tech-badge groq">Groq (Llama 3.3)</span>
+                                <span class="tech-badge groq">Groq (GPT-OSS 120B)</span>
                                 <span class="tech-badge sqlite">SQLite</span>
                             </div>
                         </div>
-                        <p>Built a full-stack AI web app that converts natural-language and voice queries into SQL using Groq's Llama 3.3 70B LLM, with safe SELECT-only execution against SQLite.</p>
+                        <p>Built a full-stack AI web app that converts natural-language and voice queries into SQL using the GPT-OSS 120B LLM on Groq, with safe SELECT-only execution against SQLite.</p>
                         <p>Implemented browser voice input via the Web Speech API and auto-generated bar/line visualizations with Recharts based on data shape (time-series vs categorical).</p>
                         <p>Supported custom .db/.sqlite/.csv uploads, 6-query conversation history for context-aware SQL, and AI-generated plain-English result summaries.</p>
                         <div class="project-links">
@@ -322,8 +364,8 @@ const appConfigs = {
                     <div class="availability-info">
                         <h3>Quick Info</h3>
                         <p>📍 Halifax, Nova Scotia, Canada</p>
-                        <p>🚀 Open to new opportunities (Summer/Fall 2026)</p>
-                        <p>💼 Full-stack development, AI/ML, mobile apps</p>
+                        <p>🚀 Open to new-grad roles after graduating in August 2027</p>
+                        <p>💼 Backend development, AI, APIs and cloud</p>
                     </div>
                 </div>
             </div>
@@ -417,10 +459,10 @@ const appConfigs = {
                             <div class="message-text">
                                 Hi! I'm here to help you learn about Sidhant Kumar. I can answer questions about his:
                                 <ul>
-                                    <li>📚 Education at Dalhousie University (4.0+ GPA)</li>
-                                    <li>💼 IT Internship at Sewa International & AI Trainer role at DataAnnotation</li>
-                                    <li>🚀 Projects like PeerSync, VoiceToSQL, House Price Predictor, Groki, and more</li>
-                                    <li>⚡ Technical skills in Python, TypeScript, React, FastAPI, ML, and more</li>
+                                    <li>📚 Education at Dalhousie University (4.13/4.3 CGPA)</li>
+                                    <li>💼 Software Development Internship at Quest Software & AI Trainer role at DataAnnotation</li>
+                                    <li>🚀 Projects like seaSEArch, PeerSync, VoiceToSQL, Groki, and more</li>
+                                    <li>⚡ Technical skills in C#, Python, TypeScript, React, FastAPI, Kubernetes, and more</li>
                                     <li>🎯 Career goals and achievements</li>
                                 </ul>
                                 Ask me anything!
@@ -448,6 +490,7 @@ const appConfigs = {
 //roles 
 const roles = [
     "Computer Science Student",
+    "Software Development Intern",
     "Full Stack Developer",
     "Problem Solver",
     "Lifelong Learner",
@@ -975,62 +1018,60 @@ function downloadResume(format) {
 function downloadTextResume() {
     const resumeText = `
 SIDHANT KUMAR
-(902) 943-6901 | sd247182@dal.ca | LinkedIn | GitHub | Portfolio
+Halifax, NS | (902) 943-6901 | sd247182@dal.ca
+linkedin.com/in/sidhant-kumar-90ba65290 | github.com/sidhantkumar1315 | sidhantkumar1315.github.io/portfolioWebsite
 
 EDUCATION
-Dalhousie University                                                    Sept 2023 – Present
-Bachelor of Computer Science, CGPA – 4.11/4.3                          Halifax, NS
-Co-op Work Term Availability: 4 months or 8 months
-
-TECHNICAL SKILLS
-Languages: Python, Java, JavaScript, C, Node.js, HTML, CSS, SQL, PHP
-Frameworks & Libraries: React, Express.js, Flask, Tailwind CSS, Bootstrap, NumPy, Pandas, Plotly
-Databases: PostgreSQL, MySQL, MongoDB, Oracle
-Tools & Platforms: Git, GitHub, VS Code, Cursor, IntelliJ, PyCharm, Android Studio, Jupyter, Postman, Vercel, Zoho Desk
-Machine Learning: Linear Regression, Gradient Descent, Feature Engineering, Data Preprocessing, Model Evaluation
+Dalhousie University                                                    Expected Aug 2027
+Bachelor of Computer Science (Co-op), CGPA 4.13/4.3                     Halifax, NS
+Relevant Coursework: Advanced Cloud Architecture, Advanced Web Services, Networks and Communications
 
 EXPERIENCE
-Information Technology Intern (Hybrid)                                  Jan 2026 – Apr 2026
-Sewa International — New Delhi, India
-• Triaged and resolved internal IT tickets in Zoho Desk — hardware, software, networking, and account-access issues.
-• Authored runbooks and technical documentation that standardized IT ticket-resolution and onboarding workflows.
-• Contributed to IT and CS projects through data management, software operations, and system update rollouts.
-
-Software Developer – AI Trainer (Remote)                               Nov 2024 – Mar 2025
-DataAnnotation
-• Reviewed AI-generated code responses to user prompts in Python, JavaScript, and other languages, judging correctness and logic.
-• Provided corrected code or rubric-based written feedback on flawed outputs to refine the model's future behavior.
+Software Development Intern                                             Sep 2026 – Apr 2027
+Quest Software, Identity Recovery for Microsoft Entra ID (R&D) — Halifax, NS (Remote)
+• Closed about 40 work items and merged 30+ pull requests in C# and Python microservices on Kubernetes, including bug fixes, features and UI changes, for a production product that backs up and restores Microsoft Entra ID.
+• Fixed restore bugs involving service principals, Conditional Access policies and Intune devices, finding root causes with Freelens, pytest, Microsoft Graph Explorer and GitHub Copilot.
+• Building a feature that records the initiating user's email in the event log, so customers can trace who started each event.
+• Take work items from Azure Boards through the full SDLC: code with GitHub Copilot, open pull requests on GitHub, test on my own stage environment, then deploy to the shared environment for QA review against acceptance criteria.
+• Improved the developer onboarding guide with step-by-step setup for AWS Parameter Store and access tokens.
+• Work in an Agile Scrum team with daily scrum, sprint planning and sprint demos.
 
 PROJECTS
-PeerSync — Real-Time Collaborative Coding VS Code Extension            Feb 2026 – May 2026
+seaSEArch — Offline Fish Survey Video Analysis Tool (RBC HubHacks 2026)  Nov 2026
+Python, Streamlit, OpenCV, NumPy, pandas, SQLite, YOLO (Ultralytics), BioCLIP 2, PyTorch
+• Co-built with a team of 5 an offline tool that helps Coastal Action, a Nova Scotia environmental non-profit, find, identify and count fish in underwater survey videos on their own laptop, with no cloud AI.
+• Cut a 36-minute 4K survey video to 27 moments (about 2.6 minutes) to review, skipping about 93% of the footage, using OpenCV motion detection (MOG2 background subtraction).
+• Added optional local AI suggestions (YOLO, BioCLIP 2) that a person confirms, backed by 86 automated tests.
+
+PeerSync — Real-Time Collaborative Coding VS Code Extension             Feb 2026 – May 2026
 TypeScript, Node.js, Yjs CRDT, Socket.io, WebRTC, SimplePeer, Render
-• Built and shipped a full-stack VS Code extension to the Marketplace with real-time collaborative coding, live cursors, text chat, and P2P audio/video calling.
-• Implemented conflict-free multi-user editing via Yjs CRDT broadcasting delta updates over Socket.io, plus WebRTC P2P audio/video using SimplePeer with canvas-based Picture-in-Picture compositing.
-• Designed a Node.js signaling server on Render handling room management, SDP/ICE relay, workspace snapshot sync, and multi-language code execution with live output streaming.
+• Built and published a full-stack VS Code extension on the Visual Studio Marketplace (70+ installs) with real-time collaborative coding, live cursors, text chat, and peer-to-peer audio and video.
+• Implemented conflict-free multi-user editing in TypeScript using Yjs CRDT over Socket.io at sub-second latency.
+• Engineered a Node.js signaling server with sandboxed code execution across 5 runtimes (Python, Go, Java, C/C++, Node.js), handling room management and SDP/ICE relay for WebRTC.
 
-VoiceToSQL — Natural Language & Voice Query AI Web App                 Oct 2025 – Present
-React, Vite, FastAPI, Python, Groq API (Llama 3.3 70B), SQLite, Recharts
-• Built a full-stack AI web app that converts natural-language and voice queries into SQL using Groq's Llama 3.3 70B LLM, with safe SELECT-only execution against SQLite.
-• Implemented browser voice input via the Web Speech API and auto-generated bar/line visualizations with Recharts.
-• Supported custom .db/.sqlite/.csv uploads, 6-query conversation history for context-aware SQL, and AI-generated plain-English result summaries.
+VoiceToSQL — Natural Language and Voice Query AI Web App                Oct 2025 – Present
+Python, FastAPI, React, Vite, Groq API (GPT-OSS 120B), SQLite, Recharts
+• Built a full-stack web app with a Python FastAPI REST API and a React frontend that converts natural-language and voice queries into SQL using the GPT-OSS 120B LLM through the Groq API.
+• Implemented SELECT-only SQL execution with input validation, SQLite and CSV uploads, and 6-query chat history.
+• Deployed with CI/CD on Vercel, with auto-generated Recharts visualizations and AI-written plain-English summaries.
 
-House Price Predictor — ML Web Application | GitHub | Live             Aug 2025 – Sept 2025
-Python, Flask, NumPy, Pandas, Plotly, HTML/CSS, JavaScript
-• Built linear regression model from scratch using gradient descent optimization.
-• Achieved 72.8% R² accuracy predicting house prices on the Ames Housing dataset.
-• Engineered 16+ features through preprocessing, encoding, and normalization.
-• Deployed web app with real-time predictions and interactive dashboards.
+Groki — AI Voice-Controlled Inventory Manager                           Jan 2025 – Aug 2025
+React, Node.js, Google Gemini API, Supabase (PostgreSQL), Vercel
+• Built a wake-word activated full-stack web app in React and Node.js for hands-free pantry inventory management.
+• Integrated the Google Gemini API for AI recipe recommendations, with secure authentication and PostgreSQL storage through Supabase, deployed on Vercel with a CI/CD pipeline.
 
-Groki — AI Voice-Controlled Inventory Manager | GitHub | Live           Jan 2025 – Aug 2025
-React, Node.js, Gemini API, Supabase
-• Built a wake-word-activated inventory system enabling fully hands-free pantry management on the web.
-• Integrated Google's Gemini API to recommend recipes from real-time pantry contents.
-• Implemented secure authentication and PostgreSQL storage via Supabase; deployed on Vercel.
+TECHNICAL SKILLS
+Languages: C#, Python, Java, JavaScript, TypeScript, C, C++, SQL, HTML, CSS
+Frameworks and Libraries: React, Node.js, Express, FastAPI, Flask, NumPy, pandas, pytest, Tailwind CSS, Vite
+Cloud: Kubernetes, Docker, Azure DevOps (Boards, Pipelines), GitHub Actions, AWS (EC2, S3, Lambda, DynamoDB)
+Databases: Microsoft SQL Server, PostgreSQL, MySQL, MongoDB, SQLite, Oracle
+Tools: Git, GitHub, GitHub Copilot, Visual Studio, VS Code, Postman, Linux, Microsoft Entra ID, Microsoft Graph API
+Practices: Agile, Scrum, CI/CD, REST APIs, Unit Testing, Object-Oriented Programming, Data Structures and Algorithms
 
-HONORS & ACTIVITIES
-• Dalhousie University Global Entrance Scholarship.
-• Sexton Scholar.
-• Coursera ML Specialization Certificate (Stanford/Andrew Ng).
+HONORS AND CERTIFICATIONS
+Honors: Dalhousie Global Entrance Scholarship; Sexton Scholar
+Certifications: Machine Learning Specialization (Coursera, Andrew Ng); Secure Coding (LinkedIn Learning)
+Activities: Dalhousie Programming Contest, Nov 2025 (2-hour, 5-question algorithmic contest with no internet or AI tools)
     `.trim();
     
     const blob = new Blob([resumeText], { type: 'text/plain' });
@@ -1046,59 +1087,59 @@ function printResume() {
         <div style="font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.3; font-size: 12px;">
             <header style="text-align: center; border-bottom: 2px solid #333; padding-bottom: 12px; margin-bottom: 16px;">
                 <h1 style="margin: 0; font-size: 22px; font-weight: bold;">SIDHANT KUMAR</h1>
-                <p style="margin: 4px 0; font-size: 12px;">(902) 943-6901 | sd247182@dal.ca | LinkedIn | GitHub | Portfolio</p>
+                <p style="margin: 4px 0; font-size: 12px;">Halifax, NS | (902) 943-6901 | sd247182@dal.ca</p>
+                <p style="margin: 2px 0; font-size: 11px;">linkedin.com/in/sidhant-kumar-90ba65290 | github.com/sidhantkumar1315 | sidhantkumar1315.github.io/portfolioWebsite</p>
             </header>
-            
+
             <section style="margin-bottom: 14px;">
                 <h2 style="font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 3px; margin-bottom: 7px; font-weight: bold;">EDUCATION</h2>
-                <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">Dalhousie University | Sept 2023 – Present | Halifax, NS</p>
-                <p style="margin: 2px 0; font-size: 11px;">Bachelor of Computer Science, CGPA – 4.11/4.3 | Co-op Work Term Availability: 4 months or 8 months</p>
-            </section>
-            
-            <section style="margin-bottom: 14px;">
-                <h2 style="font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 3px; margin-bottom: 7px; font-weight: bold;">TECHNICAL SKILLS</h2>
-                <p style="margin: 2px 0; font-size: 10px;"><strong>Languages:</strong> Python, Java, JavaScript, C, Node.js, HTML, CSS, SQL, PHP</p>
-                <p style="margin: 2px 0; font-size: 10px;"><strong>Frameworks & Libraries:</strong> React, Express.js, Flask, Tailwind CSS, Bootstrap, NumPy, Pandas, Plotly</p>
-                <p style="margin: 2px 0; font-size: 10px;"><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB, Oracle</p>
-                <p style="margin: 2px 0; font-size: 10px;"><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Cursor, IntelliJ, PyCharm, Android Studio, Jupyter, Postman, Vercel, Zoho Desk</p>
-                <p style="margin: 2px 0; font-size: 10px;"><strong>Machine Learning:</strong> Linear Regression, Gradient Descent, Feature Engineering, Data Preprocessing, Model Evaluation</p>
+                <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">Dalhousie University | Expected Aug 2027 | Halifax, NS</p>
+                <p style="margin: 2px 0; font-size: 10px;">Bachelor of Computer Science (Co-op), CGPA 4.13/4.3</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Relevant Coursework:</strong> Advanced Cloud Architecture, Advanced Web Services, Networks and Communications</p>
             </section>
 
             <section style="margin-bottom: 14px;">
                 <h2 style="font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 3px; margin-bottom: 7px; font-weight: bold;">EXPERIENCE</h2>
-                <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">Information Technology Intern (Hybrid) | Sewa International — New Delhi, India | Jan 2026 – Apr 2026</p>
-                <p style="margin: 2px 0; font-size: 10px;">• Triaged and resolved internal IT tickets in Zoho Desk — hardware, software, networking, and account-access issues • Authored runbooks and technical documentation standardizing IT ticket-resolution and onboarding workflows • Contributed to IT and CS projects through data management, software operations, and system update rollouts</p>
-                <p style="margin: 6px 0 2px 0; font-weight: bold; font-size: 11px;">Software Developer – AI Trainer (Remote) | DataAnnotation | Nov 2024 – Mar 2025</p>
-                <p style="margin: 2px 0; font-size: 10px;">• Reviewed AI-generated code responses in Python, JavaScript, and other languages, judging correctness and logic • Provided corrected code or rubric-based written feedback on flawed outputs to refine the model's future behavior</p>
+                <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">Software Development Intern | Quest Software, Identity Recovery for Microsoft Entra ID (R&amp;D) | Sep 2026 – Apr 2027</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Closed about 40 work items and merged 30+ pull requests in C# and Python microservices on Kubernetes, including bug fixes, features and UI changes, for a production product that backs up and restores Microsoft Entra ID</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Fixed restore bugs involving service principals, Conditional Access policies and Intune devices, finding root causes with Freelens, pytest, Microsoft Graph Explorer and GitHub Copilot</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Building a feature that records the initiating user's email in the event log, so customers can trace who started each event</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Take work items from Azure Boards through the full SDLC: code with GitHub Copilot, open pull requests on GitHub, test on my own stage environment, then deploy to the shared environment for QA review against acceptance criteria</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Improved the developer onboarding guide with step-by-step setup for AWS Parameter Store and access tokens</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Work in an Agile Scrum team with daily scrum, sprint planning and sprint demos</p>
             </section>
 
             <section style="margin-bottom: 12px;">
                 <h2 style="font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 3px; margin-bottom: 7px; font-weight: bold;">PROJECTS</h2>
-                <div style="margin-bottom: 6px;">
-                    <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">PeerSync — Real-Time Collaborative Coding VS Code Extension | Feb 2026 – May 2026</p>
-                    <p style="margin: 1px 0; font-size: 10px; font-style: italic;">TypeScript, Node.js, Yjs CRDT, Socket.io, WebRTC, SimplePeer, Render</p>
-                    <p style="margin: 2px 0; font-size: 10px;">• Built and shipped a full-stack VS Code extension to the Marketplace with real-time collaborative coding, live cursors, text chat, and P2P audio/video calling • Implemented conflict-free multi-user editing via Yjs CRDT and WebRTC P2P audio/video with Picture-in-Picture compositing • Node.js signaling server handling room management, SDP/ICE relay, and multi-language code execution</p>
-                </div>
-                <div style="margin-bottom: 6px;">
-                    <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">VoiceToSQL — Natural Language & Voice Query AI Web App | Oct 2025 – Present</p>
-                    <p style="margin: 1px 0; font-size: 10px; font-style: italic;">React, Vite, FastAPI, Python, Groq API (Llama 3.3 70B), SQLite, Recharts</p>
-                    <p style="margin: 2px 0; font-size: 10px;">• Built a full-stack AI web app converting natural-language and voice queries into SQL using Groq's Llama 3.3 70B LLM • Voice input via Web Speech API with auto-generated Recharts visualizations based on data shape • Custom .db/.sqlite/.csv uploads, 6-query conversation history, and AI-generated plain-English result summaries</p>
-                </div>
-                <div style="margin-bottom: 6px;">
-                    <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">House Price Predictor — ML Web Application | Aug 2025 – Sept 2025</p>
-                    <p style="margin: 1px 0; font-size: 10px; font-style: italic;">Python, Flask, NumPy, Pandas, Plotly, HTML/CSS, JavaScript</p>
-                    <p style="margin: 2px 0; font-size: 10px;">• Built linear regression model from scratch using gradient descent optimization • Achieved 72.8% R² accuracy predicting house prices on the Ames Housing dataset • Deployed web app with real-time predictions and interactive dashboards</p>
-                </div>
-                <div style="margin-bottom: 6px;">
-                    <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">Groki — AI Voice-Controlled Inventory Manager | Jan 2025 – Aug 2025</p>
-                    <p style="margin: 1px 0; font-size: 10px; font-style: italic;">React, Node.js, Gemini API, Supabase</p>
-                    <p style="margin: 2px 0; font-size: 10px;">• Built a wake-word-activated inventory system for hands-free pantry management • Integrated Gemini AI to recommend recipes from real-time pantry contents • Secure authentication and PostgreSQL storage via Supabase; deployed on Vercel</p>
-                </div>
+                <p style="margin: 2px 0; font-weight: bold; font-size: 11px;">seaSEArch — Offline Fish Survey Video Analysis Tool (RBC HubHacks 2026) | Nov 2026</p>
+                <p style="margin: 1px 0; font-size: 10px; font-style: italic;">Python, Streamlit, OpenCV, NumPy, pandas, SQLite, YOLO (Ultralytics), BioCLIP 2, PyTorch</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Co-built with a team of 5 an offline tool that helps Coastal Action, a Nova Scotia environmental non-profit, find, identify and count fish in underwater survey videos on their own laptop, with no cloud AI • Cut a 36-minute 4K survey video to 27 moments (about 2.6 minutes) to review, skipping about 93% of the footage, using OpenCV motion detection • Added optional local AI suggestions (YOLO, BioCLIP 2) that a person confirms, backed by 86 automated tests</p>
+                <p style="margin: 6px 0 2px 0; font-weight: bold; font-size: 11px;">PeerSync — Real-Time Collaborative Coding VS Code Extension | Feb 2026 – May 2026</p>
+                <p style="margin: 1px 0; font-size: 10px; font-style: italic;">TypeScript, Node.js, Yjs CRDT, Socket.io, WebRTC, SimplePeer, Render</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Built and published a full-stack VS Code extension on the Visual Studio Marketplace (70+ installs) with real-time collaborative coding, live cursors, text chat, and peer-to-peer audio and video • Conflict-free multi-user editing in TypeScript using Yjs CRDT over Socket.io at sub-second latency • Node.js signaling server with sandboxed code execution across 5 runtimes, handling room management and SDP/ICE relay for WebRTC</p>
+                <p style="margin: 6px 0 2px 0; font-weight: bold; font-size: 11px;">VoiceToSQL — Natural Language and Voice Query AI Web App | Oct 2025 – Present</p>
+                <p style="margin: 1px 0; font-size: 10px; font-style: italic;">Python, FastAPI, React, Vite, Groq API (GPT-OSS 120B), SQLite, Recharts</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Full-stack web app with a Python FastAPI REST API and a React frontend that converts natural-language and voice queries into SQL using the GPT-OSS 120B LLM through the Groq API • SELECT-only SQL execution with input validation, SQLite and CSV uploads, and 6-query chat history • Deployed with CI/CD on Vercel, with auto-generated Recharts visualizations and AI-written plain-English summaries</p>
+                <p style="margin: 6px 0 2px 0; font-weight: bold; font-size: 11px;">Groki — AI Voice-Controlled Inventory Manager | Jan 2025 – Aug 2025</p>
+                <p style="margin: 1px 0; font-size: 10px; font-style: italic;">React, Node.js, Google Gemini API, Supabase (PostgreSQL), Vercel</p>
+                <p style="margin: 2px 0; font-size: 10px;">• Wake-word activated full-stack web app in React and Node.js for hands-free pantry inventory management • Google Gemini API recipe recommendations, with secure authentication and PostgreSQL storage through Supabase, deployed on Vercel with a CI/CD pipeline</p>
+            </section>
+
+            <section style="margin-bottom: 12px;">
+                <h2 style="font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 3px; margin-bottom: 7px; font-weight: bold;">TECHNICAL SKILLS</h2>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Languages:</strong> C#, Python, Java, JavaScript, TypeScript, C, C++, SQL, HTML, CSS</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Frameworks and Libraries:</strong> React, Node.js, Express, FastAPI, Flask, NumPy, pandas, pytest, Tailwind CSS, Vite</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Cloud:</strong> Kubernetes, Docker, Azure DevOps (Boards, Pipelines), GitHub Actions, AWS (EC2, S3, Lambda, DynamoDB)</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Databases:</strong> Microsoft SQL Server, PostgreSQL, MySQL, MongoDB, SQLite, Oracle</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Tools:</strong> Git, GitHub, GitHub Copilot, Visual Studio, VS Code, Postman, Linux, Microsoft Entra ID, Microsoft Graph API</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Practices:</strong> Agile, Scrum, CI/CD, REST APIs, Unit Testing, Object-Oriented Programming, Data Structures and Algorithms</p>
             </section>
 
             <section>
-                <h2 style="font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 3px; margin-bottom: 5px; font-weight: bold;">HONORS & ACTIVITIES</h2>
-                <p style="margin: 2px 0; font-size: 10px;">• Dalhousie University Global Entrance Scholarship • Sexton Scholar • Coursera ML Specialization Certificate (Stanford/Andrew Ng)</p>
+                <h2 style="font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 3px; margin-bottom: 5px; font-weight: bold;">HONORS AND CERTIFICATIONS</h2>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Honors:</strong> Dalhousie Global Entrance Scholarship; Sexton Scholar</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Certifications:</strong> Machine Learning Specialization (Coursera, Andrew Ng); Secure Coding (LinkedIn Learning)</p>
+                <p style="margin: 2px 0; font-size: 10px;"><strong>Activities:</strong> Dalhousie Programming Contest, Nov 2025 (2-hour, 5-question algorithmic contest with no internet or AI tools)</p>
             </section>
         </div>
     `;
@@ -1151,87 +1192,105 @@ RESPONSE GUIDELINES:
 - Be professional, friendly, and conversational - avoid over-selling or excessive praise
 - Present facts naturally rather than using superlatives like "amazing", "excellent", "incredible"
 - If you don't know something specific about Sidhant, be honest but offer what you do know
+- Never make up details that aren't listed below, such as salary expectations, personal life, or how Quest Software's systems work internally. If asked, say you don't have that information and suggest contacting Sidhant directly
 
 SIDHANT KUMAR'S COMPREHENSIVE INFORMATION:
 
 PERSONAL INFO:
 - Name: Sidhant Kumar
 - Location: Halifax, Nova Scotia, Canada
-- Current Status: Computer Science student at Dalhousie University
-- CGPA: 4.11/4.3
+- Current Status: Bachelor of Computer Science (Co-op) student at Dalhousie University, currently working as a Software Development Intern at Quest Software (Sep 2026 – Apr 2027)
+- Graduating: August 2027
+- Looking for: New-grad software roles after graduation, especially in backend development, AI, API integrations and cloud. Open to roles in Nova Scotia, elsewhere in Canada, or remote
+- CGPA: 4.13/4.3
 - Email: sd247182@dal.ca
 - Phone: (902) 943-6901
-- LinkedIn: LinkedIn profile available
-- GitHub: GitHub profile available
+- LinkedIn: linkedin.com/in/sidhant-kumar-90ba65290
+- GitHub: github.com/sidhantkumar1315
 
 EXPERIENCE:
-1. Information Technology Intern (Hybrid) at Sewa International — New Delhi, India (Jan 2026 – Apr 2026)
-   - Triaged and resolved internal IT tickets in Zoho Desk — hardware, software, networking, and account-access issues
-   - Authored runbooks and technical documentation that standardized IT ticket-resolution and onboarding workflows
-   - Contributed to IT and CS projects through data management, software operations, and system update rollouts
+1. Software Development Intern (Remote) at Quest Software, on the Identity Recovery for Microsoft Entra ID R&D team (Sep 2026 – Apr 2027). His co-op term was extended through April 2027.
+   - The product backs up a company's Microsoft Entra ID (users, groups, policies and access) and restores it when something goes wrong
+   - Closed about 40 work items and merged 30+ pull requests in C# and Python microservices on Kubernetes, including bug fixes, features and UI changes
+   - Fixed restore bugs involving service principals, Conditional Access policies and Intune devices, finding root causes with Freelens, pytest, Microsoft Graph Explorer and GitHub Copilot
+   - Building a feature that records the initiating user's email in the event log, so customers can trace who started each event
+   - Takes work items from Azure Boards through the full SDLC: code with GitHub Copilot, pull requests on GitHub, testing on his own stage environment, then deployment to a shared environment for QA review against acceptance criteria
+   - Improved the developer onboarding guide
+   - Works in an Agile Scrum team with daily scrum, sprint planning and sprint demos
 
 2. Software Developer – AI Trainer (Remote) at DataAnnotation (Nov 2024 – Mar 2025)
    - Reviewed AI-generated code responses in Python, JavaScript, and other languages, judging correctness and logic
    - Provided corrected code or rubric-based written feedback on flawed outputs to refine the model's future behavior
 
 EDUCATION:
-- Bachelor of Computer Science at Dalhousie University (Sept 2023 - Present)
-- CGPA: 4.11/4.3
-- Halifax, NS
+- Bachelor of Computer Science (Co-op) at Dalhousie University, Halifax, NS (Sept 2023 – expected August 2027)
+- CGPA: 4.13/4.3
+- Relevant coursework: Advanced Cloud Architecture, Advanced Web Services, Networks and Communications
 
 TECHNICAL SKILLS:
-- Languages: Python, Java, JavaScript, C, Node.js, HTML, CSS, SQL, PHP
-- Frameworks & Libraries: React, Express.js, Flask, Tailwind CSS, Bootstrap, NumPy, Pandas, Plotly
-- Databases: PostgreSQL, MySQL, MongoDB, Oracle
-- Tools & Platforms: Git, GitHub, VS Code, Cursor, IntelliJ, PyCharm, Android Studio, Jupyter, Postman, Vercel, Zoho Desk
+- Languages: C#, Python, Java, JavaScript, TypeScript, C, C++, SQL, HTML, CSS
+- Frameworks & Libraries: React, Node.js, Express, FastAPI, Flask, NumPy, pandas, pytest, Tailwind CSS, Vite
+- Cloud & DevOps: Kubernetes, Docker, Azure DevOps (Boards, Pipelines), GitHub Actions, AWS (EC2, S3, Lambda, DynamoDB)
+- Databases: Microsoft SQL Server, PostgreSQL, MySQL, MongoDB, SQLite, Oracle
+- Tools & Platforms: Git, GitHub, GitHub Copilot, Visual Studio, VS Code, Postman, Linux, Microsoft Entra ID, Microsoft Graph API, Vercel, Render
+- Practices: Agile, Scrum, CI/CD, REST APIs, Unit Testing, Object-Oriented Programming, Data Structures and Algorithms
 - Machine Learning: Linear Regression, Gradient Descent, Feature Engineering, Data Preprocessing, Model Evaluation
 
-HONORS:
+HONORS & CERTIFICATIONS:
 - Dalhousie University Global Entrance Scholarship
 - Sexton Scholar
-- Coursera ML Specialization Certificate (Stanford/Andrew Ng)
+- Machine Learning Specialization (Coursera, Andrew Ng)
+- Programming Foundations: Secure Coding (LinkedIn Learning)
+
+ACTIVITIES:
+- RBC HubHacks 2026 (Halifax, Nov 2026): built seaSEArch with a team of 5
+- Dalhousie Programming Contest (Nov 2025): a 2-hour, 5-question algorithmic contest with no internet or AI tools
+- NASA Space Apps Challenge (Dalhousie University, Oct 2024): team of 5, built a Python game prototype with Pygame in 24 hours
 
 FEATURED PROJECTS:
-1. PeerSync — Real-Time Collaborative Coding VS Code Extension (Feb 2026 – May 2026)
-   - Built and shipped a full-stack VS Code extension to the Marketplace with real-time collaborative coding, live cursors, text chat, and P2P audio/video calling
-   - Implemented conflict-free multi-user editing via Yjs CRDT broadcasting delta updates over Socket.io, plus WebRTC P2P audio/video using SimplePeer with canvas-based Picture-in-Picture compositing
-   - Designed a Node.js signaling server on Render handling room management, SDP/ICE relay, workspace snapshot sync, and multi-language code execution with live output streaming
+1. seaSEArch — Offline Fish Survey Video Analysis Tool, RBC HubHacks 2026 (Nov 2026), a team project
+   - Co-built with a team of 5 an offline tool that helps Coastal Action, a Nova Scotia environmental non-profit, find, identify and count fish in underwater survey videos on their own laptop, with no cloud AI
+   - Cut a 36-minute 4K survey video to 27 moments (about 2.6 minutes) to review, skipping about 93% of the footage, using OpenCV motion detection
+   - Optional local AI suggestions (YOLO, BioCLIP 2) that a person confirms, backed by 86 automated tests
+   - Technologies: Python, Streamlit, OpenCV, NumPy, pandas, SQLite, YOLO (Ultralytics), BioCLIP 2, PyTorch
+
+2. PeerSync — Real-Time Collaborative Coding VS Code Extension (Feb 2026 – May 2026)
+   - Built and published a full-stack VS Code extension on the Visual Studio Marketplace (70+ installs) with real-time collaborative coding, live cursors, text chat, and P2P audio/video calling
+   - Implemented conflict-free multi-user editing via Yjs CRDT over Socket.io, plus WebRTC P2P audio/video using SimplePeer
+   - Node.js signaling server handling room management, SDP/ICE relay, and sandboxed code execution across 5 runtimes
    - Technologies: TypeScript, Node.js, Yjs CRDT, Socket.io, WebRTC, SimplePeer, Render
 
-2. VoiceToSQL — Natural Language & Voice Query AI Web App (Oct 2025 – Present)
-   - Built a full-stack AI web app that converts natural-language and voice queries into SQL using Groq's Llama 3.3 70B LLM, with safe SELECT-only execution against SQLite
-   - Implemented browser voice input via the Web Speech API and auto-generated bar/line visualizations with Recharts based on data shape
-   - Supported custom .db/.sqlite/.csv uploads, 6-query conversation history for context-aware SQL, and AI-generated plain-English result summaries
-   - Technologies: React, Vite, FastAPI, Python, Groq API (Llama 3.3 70B), SQLite, Recharts
+3. VoiceToSQL — Natural Language & Voice Query AI Web App (Oct 2025 – Present)
+   - Full-stack AI web app that converts natural-language and voice queries into SQL using the GPT-OSS 120B LLM through the Groq API, with safe SELECT-only execution against SQLite
+   - Browser voice input via the Web Speech API and auto-generated Recharts visualizations
+   - Custom SQLite and CSV uploads, 6-query conversation history, and AI-generated plain-English result summaries
+   - Technologies: React, Vite, FastAPI, Python, Groq API (GPT-OSS 120B), SQLite, Recharts
 
-3. House Price Predictor — ML Web Application (Aug 2025 – Sept 2025)
-   - Built linear regression model from scratch using gradient descent optimization
-   - Achieved 72.8% R² accuracy predicting house prices on the Ames Housing dataset
-   - Engineered 16+ features through preprocessing, encoding, and normalization
+4. House Price Predictor — ML Web Application (Aug 2025 – Sept 2025)
+   - Built a linear regression model from scratch using gradient descent
+   - Achieved 72.8% R² predicting house prices on the Ames Housing dataset, with 16+ engineered features
    - Technologies: Python, Flask, NumPy, Pandas, Plotly, HTML/CSS, JavaScript
 
-4. Peer — Collaborative Coding & Communication Platform (Apr 2025 – Jul 2025)
-   - Developed a real-time collaborative IDE with integrated chat/video, enabling teams to code together seamlessly
-   - Optimized WebSocket sync to support 10+ concurrent users with minimal latency
+5. Peer — Collaborative Coding & Communication Platform (Apr 2025 – Jul 2025)
+   - Real-time collaborative IDE with integrated chat and video
    - Technologies: React, Node.js, WebRTC, WebSockets
 
-5. Groki — AI Voice-Controlled Inventory Manager (Jan 2025 – Aug 2025)
-   - Built a wake-word-activated inventory system enabling fully hands-free pantry management on the web
-   - Integrated Google's Gemini API to recommend recipes from real-time pantry contents
-   - Implemented secure authentication and PostgreSQL storage via Supabase; deployed on Vercel
+6. Groki — AI Voice-Controlled Inventory Manager (Jan 2025 – Aug 2025)
+   - Wake-word-activated inventory system for hands-free pantry management on the web
+   - Google Gemini API recipe recommendations from real-time pantry contents
+   - Secure authentication and PostgreSQL storage via Supabase; deployed on Vercel
    - Technologies: React, Node.js, Gemini API, Supabase
 
-6. Gitofy — GitHub/GitLab Companion (Android) (Jan 2025 – Aug 2025)
-   - Created a mobile app for on-the-go repository management
-   - Implemented OAuth login + push notifications to keep users updated on tracked branches
+7. Gitofy — GitHub/GitLab Companion (Android) (Jan 2025 – Aug 2025)
+   - Mobile app for on-the-go repository management, with OAuth login and push notifications for tracked branches
    - Technologies: Java, Android, GitHub REST API
 
 EXAMPLE RESPONSES (Notice the natural, factual tone):
-- "What's 2+2?" → "That's 4! Speaking of math, Sidhant maintains a 4.0+ GPA in Computer Science and has built projects involving machine learning and compiler design. Would you like to know more about his technical projects?"
+- "What's 2+2?" → "That's 4! Speaking of numbers, Sidhant has a 4.13/4.3 CGPA in Computer Science at Dalhousie. Would you like to know more about his projects or his internship at Quest Software?"
 
-- "What programming languages do you know?" → "I'm an AI assistant, but I can tell you about Sidhant's skills! He works with Python, Java, JavaScript, C, Node.js, HTML, CSS, SQL, and PHP. He's built everything from VS Code extensions to AI-powered web apps. Would you like to hear more about any of these?"
+- "What programming languages do you know?" → "I'm an AI assistant, but I can tell you about Sidhant's skills! He works with C#, Python, Java, JavaScript, TypeScript and SQL, and uses C# and Python every day in his internship at Quest Software. Would you like to hear more about any of these?"
 
-- "Tell me a joke" → "Here's one: Why do programmers prefer dark mode? Because light attracts bugs! 😄 Speaking of programming, Sidhant has shipped projects like PeerSync (a VS Code extension) and VoiceToSQL (an AI web app). Want to know more?"
+- "Tell me a joke" → "Here's one: Why do programmers prefer dark mode? Because light attracts bugs! 😄 Speaking of programming, Sidhant has shipped projects like PeerSync (a VS Code extension with 70+ installs) and VoiceToSQL (an AI web app). Want to know more?"
 
 Focus on being helpful and presenting Sidhant's background factually without over-promotion.
 `;

@@ -149,6 +149,9 @@
 .tech-badge.fastapi { background: linear-gradient(135deg, #009688, #00796B); }
 .tech-badge.groq { background: linear-gradient(135deg, #F97316, #EA580C); }
 .tech-badge.sqlite { background: linear-gradient(135deg, #003B57, #0E6DB0); }
+.tech-badge.streamlit { background: linear-gradient(135deg, #FF4B4B, #C62828); }
+.tech-badge.opencv { background: linear-gradient(135deg, #5C3EE8, #27338E); }
+.tech-badge.yolo { background: linear-gradient(135deg, #0EA5E9, #0369A1); }
 .tech-badge.recharts { background: linear-gradient(135deg, #22C55E, #16A34A); }
 .tech-badge.flask { background: linear-gradient(135deg, #000000, #555555); }
 .tech-badge.numpy { background: linear-gradient(135deg, #4DABCF, #013243); }
